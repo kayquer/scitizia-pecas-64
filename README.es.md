@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-parts-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-parts-64)** (donación opcional)
 
 **Scitizia Parts 64** (Scitizia: peças 64 bits) es una colección gratuita de **190 piezas de coche low poly**, con el aspecto retro de las consolas de 64 bits: 31 tipos de pieza (motor, turbo, transmisión, suspensión, frenos, carrocería y conversiones), cada una desde la pieza original de fábrica hasta cinco niveles de preparación (calle, deportivo, competición, rally y preparación total), más 4 piezas especiales de premio. Son las piezas del taller del juego Kaltror Rally, sin marcas reales.
 

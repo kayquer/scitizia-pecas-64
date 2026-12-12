@@ -3,7 +3,9 @@ message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos
 title: "Scitizia: peças 64 bits - 190 peças de carro low poly em glTF/GLB"
 type: dataset
 authors:
-  - alias: kayquer
+  - given-names: Kayque
+    family-names: Rotondo
+    alias: kayquer
 repository-code: "https://github.com/kayquer/scitizia-pecas-64"
 url: "https://github.com/kayquer/scitizia-pecas-64"
 license: CC0-1.0

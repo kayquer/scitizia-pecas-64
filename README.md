@@ -1,9 +1,12 @@
 # Scitizia: 190 low-poly car parts in glTF/GLB with a retro 64-bit look
+
 🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Mosaic of the 190 low-poly car parts: air filters, exhaust headers, camshafts, turbochargers, intercoolers, gearboxes, springs, shock absorbers, roll cages, brake discs, rear wings, bumpers and auxiliary lights, from stock to full build](docs/pecas-de-carro-low-poly-64-bits.jpg)
 
-**Scitizia 64-bit parts** is a free collection of low-poly car parts with the retro look of 64-bit consoles, ready for real-time racing and garage games: **31 part types** (engine, turbo, transmission, suspension, brakes, bodywork and conversions), each in up to seven levels, from the stock factory part to the full rally build, plus 4 special prize parts. There are **190 files** in binary glTF 2.0 (`.glb`), from 6.1 to 107.1 KB, with 24 to 1,480 triangles (414 on average), vertex colors and 64×64 px textures with "nearest" filtering. The parts are the same ones from the garage of the game **Scitizia Rally Championship**, with no real brands.
+⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/scitizia-parts-64)** (free, optional donation)
+
+**Scitizia 64-bit parts** is a free collection of low-poly car parts with the retro look of 64-bit consoles, ready for real-time racing and garage games: **31 part types** (engine, turbo, transmission, suspension, brakes, bodywork and conversions), each in up to seven levels, from the stock factory part to the full rally build, plus 4 special prize parts. There are **190 files** in binary glTF 2.0 (`.glb`), from 6.1 to 107.1 KB, with 24 to 1,480 triangles (414 on average), vertex colors and 64×64 px textures with "nearest" filtering. The parts are the same ones from the garage of the game **Kaltror Rally**, with no real brands.
 
 ## Summary
 

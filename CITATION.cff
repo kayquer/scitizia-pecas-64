@@ -1,20 +1,21 @@
 cff-version: 1.2.0
 message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos estão em domínio público)."
-title: "Scitizia: peças 64 bits - 190 peças de carro low poly em glTF/GLB"
+title: "Car Parts Low Poly 3D Models: 190 low poly car parts and upgrades in glTF/GLB"
 type: dataset
 authors:
   - given-names: Kayque
     family-names: Rotondo
     alias: kayquer
-repository-code: "https://github.com/kayquer/scitizia-pecas-64"
-url: "https://github.com/kayquer/scitizia-pecas-64"
+repository-code: "https://github.com/kayquer/car-parts-low-poly-3d-models"
+url: "https://github.com/kayquer/car-parts-low-poly-3d-models"
 license: CC0-1.0
-abstract: "Coleção de 190 peças de carro em baixo polígono com visual retrô de console de 64 bits (31 tipos, da peça de fábrica à preparação total de rali, mais 4 especiais), em glTF 2.0 binário (.glb), com cor por vértice, texturas PNG de 64 px, prévias e catálogo JSON."
+abstract: "190 low poly 3D car parts with a retro 64-bit look (31 part types, from the stock part to the full rally build, plus 4 special parts), in binary glTF 2.0 (.glb) with vertex colors, 64 px PNG textures, previews and a JSON catalog. Public domain (CC0)."
 keywords:
   - low poly
   - car parts
   - auto parts
-  - upgrades
+  - car upgrades
+  - tuning
   - rally
   - racing
   - 3d models
@@ -23,3 +24,4 @@ keywords:
   - game assets
   - retro
   - 64-bit
+  - cc0

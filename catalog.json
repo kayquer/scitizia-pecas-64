@@ -1,0 +1,5445 @@
+{
+ "title": "Car Parts Low Poly 3D Models",
+ "license": "CC0-1.0",
+ "author": "Kayque Rotondo",
+ "units": "meters",
+ "up_axis": "Y",
+ "origin": "centered on X/Z, base at y = 0",
+ "count": 190,
+ "levels": [
+  {
+   "id": "stock",
+   "name": "Stock",
+   "name_pt": "De fábrica"
+  },
+  {
+   "id": "n1",
+   "name": "Street",
+   "name_pt": "Rua"
+  },
+  {
+   "id": "n2",
+   "name": "Sport",
+   "name_pt": "Esportivo"
+  },
+  {
+   "id": "n3",
+   "name": "Competition",
+   "name_pt": "Competição"
+  },
+  {
+   "id": "n4",
+   "name": "Rally",
+   "name_pt": "Rali"
+  },
+  {
+   "id": "n5",
+   "name": "Full build",
+   "name_pt": "Preparação total"
+  },
+  {
+   "id": "special",
+   "name": "Special",
+   "name_pt": "Especial"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Engine: intake and exhaust",
+   "name_pt": "Motor: admissão e escapamento",
+   "part_types": [
+    "air_filter",
+    "exhaust_header",
+    "exhaust_system"
+   ]
+  },
+  {
+   "name": "Engine: internal tuning",
+   "name_pt": "Motor: preparação interna",
+   "part_types": [
+    "camshaft",
+    "flywheel",
+    "oil_pan",
+    "radiator"
+   ]
+  },
+  {
+   "name": "Engine: electronic fuel injection",
+   "name_pt": "Motor: injeção eletrônica",
+   "part_types": [
+    "engine_control_unit"
+   ]
+  },
+  {
+   "name": "Turbo and supercharger",
+   "name_pt": "Turbo e compressor",
+   "part_types": [
+    "turbocharger",
+    "intercooler",
+    "supercharger"
+   ]
+  },
+  {
+   "name": "Transmission",
+   "name_pt": "Transmissão",
+   "part_types": [
+    "clutch",
+    "gearbox",
+    "differential",
+    "driveshafts_cv_joints"
+   ]
+  },
+  {
+   "name": "Suspension and chassis",
+   "name_pt": "Suspensão e chassi",
+   "part_types": [
+    "springs",
+    "shock_absorbers",
+    "anti_roll_bars",
+    "skid_plate",
+    "roll_cage",
+    "weight_reduction_kit"
+   ]
+  },
+  {
+   "name": "Brakes",
+   "name_pt": "Freios",
+   "part_types": [
+    "brake_pads",
+    "brake_discs_calipers",
+    "brake_bias",
+    "handbrake"
+   ]
+  },
+  {
+   "name": "Bodywork and aerodynamics",
+   "name_pt": "Carroceria e aerodinâmica",
+   "part_types": [
+    "rear_wing",
+    "front_bumper",
+    "auxiliary_lights",
+    "mud_flaps"
+   ]
+  },
+  {
+   "name": "Conversions",
+   "name_pt": "Conversões",
+   "part_types": [
+    "all_wheel_drive_conversion",
+    "seam_welded_shell"
+   ]
+  }
+ ],
+ "materials": {
+  "matte": "matte paint and plastic",
+  "gloss": "polished metal and paint",
+  "carbon": "carbon fiber",
+  "rubber": "rubber and hoses",
+  "light": "lenses (unlit)"
+ },
+ "models": [
+  {
+   "id": "air_filter_stock",
+   "name": "Stock air filter",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter: the stock part that comes with the car",
+   "file": "models/air_filter/air_filter_stock.glb",
+   "preview": "previews/air_filter/air_filter_stock.png",
+   "triangles": 180,
+   "size_kb": 14.8,
+   "bounding_box_m": {
+    "width": 0.522,
+    "height": 0.172,
+    "depth": 0.33
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Filtro de ar de fábrica",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar: a peça original que vem no carro"
+  },
+  {
+   "id": "air_filter_n1",
+   "name": "Sport panel filter",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter upgrade, street level (1 of 5)",
+   "file": "models/air_filter/air_filter_n1.glb",
+   "preview": "previews/air_filter/air_filter_n1.png",
+   "triangles": 152,
+   "size_kb": 15.3,
+   "bounding_box_m": {
+    "width": 0.3,
+    "height": 0.058,
+    "depth": 0.22
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Filtro esportivo de painel",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "air_filter_n2",
+   "name": "Washable high-flow filter",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter upgrade, sport level (2 of 5)",
+   "file": "models/air_filter/air_filter_n2.glb",
+   "preview": "previews/air_filter/air_filter_n2.png",
+   "triangles": 180,
+   "size_kb": 14.1,
+   "bounding_box_m": {
+    "width": 0.372,
+    "height": 0.152,
+    "depth": 0.152
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Filtro de alto fluxo lavável",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "air_filter_n3",
+   "name": "Conical filter with cold air intake",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter upgrade, competition level (3 of 5)",
+   "file": "models/air_filter/air_filter_n3.glb",
+   "preview": "previews/air_filter/air_filter_n3.png",
+   "triangles": 224,
+   "size_kb": 17.4,
+   "bounding_box_m": {
+    "width": 0.39,
+    "height": 0.22,
+    "depth": 0.26
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Filtro cônico com tomada de ar frio",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "air_filter_n4",
+   "name": "Sealed airbox",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter upgrade, rally level (4 of 5)",
+   "file": "models/air_filter/air_filter_n4.glb",
+   "preview": "previews/air_filter/air_filter_n4.png",
+   "triangles": 292,
+   "size_kb": 23.2,
+   "bounding_box_m": {
+    "width": 0.43,
+    "height": 0.22,
+    "depth": 0.26
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Caixa de ar fechada",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "air_filter_n5",
+   "name": "Competition intake with ram-air scoop",
+   "part_type": "Air filter",
+   "part_type_id": "air_filter",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: intake and exhaust",
+   "description": "Air filter upgrade, full build level (5 of 5)",
+   "file": "models/air_filter/air_filter_n5.glb",
+   "preview": "previews/air_filter/air_filter_n5.png",
+   "triangles": 316,
+   "size_kb": 25.2,
+   "bounding_box_m": {
+    "width": 0.46,
+    "height": 0.38,
+    "depth": 0.26
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Admissão de competição com tomada dinâmica",
+   "part_type_pt": "Filtro de ar",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Filtro de ar, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "exhaust_header_stock",
+   "name": "Stock exhaust header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header: the stock part that comes with the car",
+   "file": "models/exhaust_header/exhaust_header_stock.glb",
+   "preview": "previews/exhaust_header/exhaust_header_stock.png",
+   "triangles": 308,
+   "size_kb": 23.3,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.338,
+    "depth": 0.147
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Coletor de escape de fábrica",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape: a peça original que vem no carro"
+  },
+  {
+   "id": "exhaust_header_n1",
+   "name": "Tuned 4-into-1 header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header upgrade, street level (1 of 5)",
+   "file": "models/exhaust_header/exhaust_header_n1.glb",
+   "preview": "previews/exhaust_header/exhaust_header_n1.png",
+   "triangles": 412,
+   "size_kb": 29.9,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.29,
+    "depth": 0.191
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Coletor dimensionado 4x1",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "exhaust_header_n2",
+   "name": "4-2-1 header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header upgrade, sport level (2 of 5)",
+   "file": "models/exhaust_header/exhaust_header_n2.glb",
+   "preview": "previews/exhaust_header/exhaust_header_n2.png",
+   "triangles": 488,
+   "size_kb": 34.4,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.46,
+    "depth": 0.191
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Coletor 4x2x1",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "exhaust_header_n3",
+   "name": "Stainless steel 4-2-1 header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header upgrade, competition level (3 of 5)",
+   "file": "models/exhaust_header/exhaust_header_n3.glb",
+   "preview": "previews/exhaust_header/exhaust_header_n3.png",
+   "triangles": 488,
+   "size_kb": 34.6,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.49,
+    "depth": 0.191
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Coletor 4x2x1 em inox",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "exhaust_header_n4",
+   "name": "Stainless steel competition header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header upgrade, rally level (4 of 5)",
+   "file": "models/exhaust_header/exhaust_header_n4.glb",
+   "preview": "previews/exhaust_header/exhaust_header_n4.png",
+   "triangles": 512,
+   "size_kb": 36.1,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.52,
+    "depth": 0.191
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Coletor de competição em inox",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "exhaust_header_n5",
+   "name": "Long-tube competition header",
+   "part_type": "Exhaust header",
+   "part_type_id": "exhaust_header",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust header upgrade, full build level (5 of 5)",
+   "file": "models/exhaust_header/exhaust_header_n5.glb",
+   "preview": "previews/exhaust_header/exhaust_header_n5.png",
+   "triangles": 608,
+   "size_kb": 44.1,
+   "bounding_box_m": {
+    "width": 0.42,
+    "height": 0.55,
+    "depth": 0.191
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Coletor de competição de tubos longos",
+   "part_type_pt": "Coletor de escape",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Coletor de escape, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "exhaust_system_stock",
+   "name": "Stock exhaust system",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system: the stock part that comes with the car",
+   "file": "models/exhaust_system/exhaust_system_stock.glb",
+   "preview": "previews/exhaust_system/exhaust_system_stock.png",
+   "triangles": 144,
+   "size_kb": 11.4,
+   "bounding_box_m": {
+    "width": 1.002,
+    "height": 0.19,
+    "depth": 0.2
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Escapamento de fábrica",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento: a peça original que vem no carro"
+  },
+  {
+   "id": "exhaust_system_n1",
+   "name": "Sport exhaust (straight-through muffler)",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system upgrade, street level (1 of 5)",
+   "file": "models/exhaust_system/exhaust_system_n1.glb",
+   "preview": "previews/exhaust_system/exhaust_system_n1.png",
+   "triangles": 284,
+   "size_kb": 19,
+   "bounding_box_m": {
+    "width": 1.003,
+    "height": 0.164,
+    "depth": 0.172
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Escapamento esportivo (abafador direto)",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "exhaust_system_n2",
+   "name": "Tuned exhaust system",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system upgrade, sport level (2 of 5)",
+   "file": "models/exhaust_system/exhaust_system_n2.glb",
+   "preview": "previews/exhaust_system/exhaust_system_n2.png",
+   "triangles": 284,
+   "size_kb": 19,
+   "bounding_box_m": {
+    "width": 1.023,
+    "height": 0.175,
+    "depth": 0.184
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Escapamento dimensionado",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "exhaust_system_n3",
+   "name": "Stainless steel tuned exhaust system",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system upgrade, competition level (3 of 5)",
+   "file": "models/exhaust_system/exhaust_system_n3.glb",
+   "preview": "previews/exhaust_system/exhaust_system_n3.png",
+   "triangles": 364,
+   "size_kb": 24.8,
+   "bounding_box_m": {
+    "width": 1.043,
+    "height": 0.186,
+    "depth": 0.196
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Escapamento dimensionado em inox",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "exhaust_system_n4",
+   "name": "Competition exhaust system",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system upgrade, rally level (4 of 5)",
+   "file": "models/exhaust_system/exhaust_system_n4.glb",
+   "preview": "previews/exhaust_system/exhaust_system_n4.png",
+   "triangles": 376,
+   "size_kb": 31.2,
+   "bounding_box_m": {
+    "width": 1.063,
+    "height": 0.238,
+    "depth": 0.208
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Escapamento de competição",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "exhaust_system_n5",
+   "name": "Titanium competition exhaust system",
+   "part_type": "Exhaust system",
+   "part_type_id": "exhaust_system",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: intake and exhaust",
+   "description": "Exhaust system upgrade, full build level (5 of 5)",
+   "file": "models/exhaust_system/exhaust_system_n5.glb",
+   "preview": "previews/exhaust_system/exhaust_system_n5.png",
+   "triangles": 376,
+   "size_kb": 31.2,
+   "bounding_box_m": {
+    "width": 1.083,
+    "height": 0.25,
+    "depth": 0.22
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Escapamento de competição em titânio",
+   "part_type_pt": "Escapamento",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: admissão e escapamento",
+   "description_pt": "Escapamento, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "camshaft_stock",
+   "name": "Stock camshaft",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft: the stock part that comes with the car",
+   "file": "models/camshaft/camshaft_stock.glb",
+   "preview": "previews/camshaft/camshaft_stock.png",
+   "triangles": 704,
+   "size_kb": 45.7,
+   "bounding_box_m": {
+    "width": 0.48,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Comando de válvulas de fábrica",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas: a peça original que vem no carro"
+  },
+  {
+   "id": "camshaft_n1",
+   "name": "Street camshaft (mild profile)",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft upgrade, street level (1 of 5)",
+   "file": "models/camshaft/camshaft_n1.glb",
+   "preview": "previews/camshaft/camshaft_n1.png",
+   "triangles": 704,
+   "size_kb": 45.7,
+   "bounding_box_m": {
+    "width": 0.48,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Comando de rua (graduação suave)",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "camshaft_n2",
+   "name": "Sport camshaft",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft upgrade, sport level (2 of 5)",
+   "file": "models/camshaft/camshaft_n2.glb",
+   "preview": "previews/camshaft/camshaft_n2.png",
+   "triangles": 704,
+   "size_kb": 45.7,
+   "bounding_box_m": {
+    "width": 0.48,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Comando esportivo",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "camshaft_n3",
+   "name": "Aggressive camshaft",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft upgrade, competition level (3 of 5)",
+   "file": "models/camshaft/camshaft_n3.glb",
+   "preview": "previews/camshaft/camshaft_n3.png",
+   "triangles": 832,
+   "size_kb": 55.1,
+   "bounding_box_m": {
+    "width": 0.492,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Comando bravo",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "camshaft_n4",
+   "name": "Competition camshaft",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft upgrade, rally level (4 of 5)",
+   "file": "models/camshaft/camshaft_n4.glb",
+   "preview": "previews/camshaft/camshaft_n4.png",
+   "triangles": 880,
+   "size_kb": 58.3,
+   "bounding_box_m": {
+    "width": 0.492,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Comando de competição",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "camshaft_n5",
+   "name": "High-duration camshaft",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft upgrade, full build level (5 of 5)",
+   "file": "models/camshaft/camshaft_n5.glb",
+   "preview": "previews/camshaft/camshaft_n5.png",
+   "triangles": 928,
+   "size_kb": 61.6,
+   "bounding_box_m": {
+    "width": 0.492,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Comando de alta graduação",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "camshaft_special",
+   "name": "Special series camshaft (prize)",
+   "part_type": "Camshaft",
+   "part_type_id": "camshaft",
+   "level": "special",
+   "level_name": "Special",
+   "section": "Engine: internal tuning",
+   "description": "Camshaft: special prize part, outside the upgrade tree",
+   "file": "models/camshaft/camshaft_special.glb",
+   "preview": "previews/camshaft/camshaft_special.png",
+   "triangles": 1016,
+   "size_kb": 67,
+   "bounding_box_m": {
+    "width": 0.492,
+    "height": 0.119,
+    "depth": 0.119
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Comando da série especial (prêmio)",
+   "part_type_pt": "Comando de válvulas",
+   "level_name_pt": "Especial",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Comando de válvulas: peça especial de prêmio, fora da árvore de melhorias"
+  },
+  {
+   "id": "flywheel_stock",
+   "name": "Stock flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel: the stock part that comes with the car",
+   "file": "models/flywheel/flywheel_stock.glb",
+   "preview": "previews/flywheel/flywheel_stock.png",
+   "triangles": 496,
+   "size_kb": 34.4,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.066,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Volante do motor de fábrica",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor: a peça original que vem no carro"
+  },
+  {
+   "id": "flywheel_n1",
+   "name": "Lightened flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel upgrade, street level (1 of 5)",
+   "file": "models/flywheel/flywheel_n1.glb",
+   "preview": "previews/flywheel/flywheel_n1.png",
+   "triangles": 624,
+   "size_kb": 41.7,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.06,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Volante aliviado",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "flywheel_n2",
+   "name": "Lightweight steel flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel upgrade, sport level (2 of 5)",
+   "file": "models/flywheel/flywheel_n2.glb",
+   "preview": "previews/flywheel/flywheel_n2.png",
+   "triangles": 688,
+   "size_kb": 45.4,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.054,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Volante de aço leve",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "flywheel_n3",
+   "name": "Balanced lightweight steel flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel upgrade, competition level (3 of 5)",
+   "file": "models/flywheel/flywheel_n3.glb",
+   "preview": "previews/flywheel/flywheel_n3.png",
+   "triangles": 896,
+   "size_kb": 59.9,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.048,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Volante de aço leve balanceado",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "flywheel_n4",
+   "name": "Chromoly flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel upgrade, rally level (4 of 5)",
+   "file": "models/flywheel/flywheel_n4.glb",
+   "preview": "previews/flywheel/flywheel_n4.png",
+   "triangles": 960,
+   "size_kb": 63.6,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.042,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Volante de cromo-molibdênio",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "flywheel_n5",
+   "name": "Aluminum competition flywheel",
+   "part_type": "Flywheel",
+   "part_type_id": "flywheel",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: internal tuning",
+   "description": "Flywheel upgrade, full build level (5 of 5)",
+   "file": "models/flywheel/flywheel_n5.glb",
+   "preview": "previews/flywheel/flywheel_n5.png",
+   "triangles": 960,
+   "size_kb": 63.6,
+   "bounding_box_m": {
+    "width": 0.299,
+    "height": 0.036,
+    "depth": 0.299
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Volante de competição em alumínio",
+   "part_type_pt": "Volante do motor",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Volante do motor, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "oil_pan_stock",
+   "name": "Stock oil pan",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan: the stock part that comes with the car",
+   "file": "models/oil_pan/oil_pan_stock.glb",
+   "preview": "previews/oil_pan/oil_pan_stock.png",
+   "triangles": 280,
+   "size_kb": 22.1,
+   "bounding_box_m": {
+    "width": 0.5,
+    "height": 0.154,
+    "depth": 0.3
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Cárter de fábrica",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter: a peça original que vem no carro"
+  },
+  {
+   "id": "oil_pan_n1",
+   "name": "Baffled oil pan",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan upgrade, street level (1 of 5)",
+   "file": "models/oil_pan/oil_pan_n1.glb",
+   "preview": "previews/oil_pan/oil_pan_n1.png",
+   "triangles": 280,
+   "size_kb": 22.1,
+   "bounding_box_m": {
+    "width": 0.5,
+    "height": 0.154,
+    "depth": 0.3
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Cárter com chicanas",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "oil_pan_n2",
+   "name": "Finned baffled oil pan",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan upgrade, sport level (2 of 5)",
+   "file": "models/oil_pan/oil_pan_n2.glb",
+   "preview": "previews/oil_pan/oil_pan_n2.png",
+   "triangles": 340,
+   "size_kb": 27.2,
+   "bounding_box_m": {
+    "width": 0.5,
+    "height": 0.154,
+    "depth": 0.3
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Cárter aletado com chicanas",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "oil_pan_n3",
+   "name": "Extended oil pan with trap doors",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan upgrade, competition level (3 of 5)",
+   "file": "models/oil_pan/oil_pan_n3.glb",
+   "preview": "previews/oil_pan/oil_pan_n3.png",
+   "triangles": 352,
+   "size_kb": 28.3,
+   "bounding_box_m": {
+    "width": 0.5,
+    "height": 0.194,
+    "depth": 0.3
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Cárter ampliado com portinholas",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "oil_pan_n4",
+   "name": "Competition oil pan with trap doors",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan upgrade, rally level (4 of 5)",
+   "file": "models/oil_pan/oil_pan_n4.glb",
+   "preview": "previews/oil_pan/oil_pan_n4.png",
+   "triangles": 364,
+   "size_kb": 29.3,
+   "bounding_box_m": {
+    "width": 0.5,
+    "height": 0.194,
+    "depth": 0.3
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Cárter de competição com portinholas",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "oil_pan_n5",
+   "name": "Dry sump oil pan",
+   "part_type": "Oil pan",
+   "part_type_id": "oil_pan",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: internal tuning",
+   "description": "Oil pan upgrade, full build level (5 of 5)",
+   "file": "models/oil_pan/oil_pan_n5.glb",
+   "preview": "previews/oil_pan/oil_pan_n5.png",
+   "triangles": 628,
+   "size_kb": 50.9,
+   "bounding_box_m": {
+    "width": 0.717,
+    "height": 0.31,
+    "depth": 0.383
+   },
+   "materials": [
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Cárter seco",
+   "part_type_pt": "Cárter",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Cárter, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "radiator_stock",
+   "name": "Stock radiator",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: internal tuning",
+   "description": "Radiator: the stock part that comes with the car",
+   "file": "models/radiator/radiator_stock.glb",
+   "preview": "previews/radiator/radiator_stock.png",
+   "triangles": 252,
+   "size_kb": 24.5,
+   "bounding_box_m": {
+    "width": 0.768,
+    "height": 0.39,
+    "depth": 0.097
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Radiador de fábrica",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador: a peça original que vem no carro"
+  },
+  {
+   "id": "radiator_n1",
+   "name": "Aluminum radiator",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: internal tuning",
+   "description": "Radiator upgrade, street level (1 of 5)",
+   "file": "models/radiator/radiator_n1.glb",
+   "preview": "previews/radiator/radiator_n1.png",
+   "triangles": 252,
+   "size_kb": 24.5,
+   "bounding_box_m": {
+    "width": 0.808,
+    "height": 0.41,
+    "depth": 0.101
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Radiador de alumínio",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "radiator_n2",
+   "name": "Aluminum radiator with oil cooler",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: internal tuning",
+   "description": "Radiator upgrade, sport level (2 of 5)",
+   "file": "models/radiator/radiator_n2.glb",
+   "preview": "previews/radiator/radiator_n2.png",
+   "triangles": 288,
+   "size_kb": 27.5,
+   "bounding_box_m": {
+    "width": 0.848,
+    "height": 0.43,
+    "depth": 0.113
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Radiador de alumínio com radiador de óleo",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "radiator_n3",
+   "name": "High-capacity radiator",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: internal tuning",
+   "description": "Radiator upgrade, competition level (3 of 5)",
+   "file": "models/radiator/radiator_n3.glb",
+   "preview": "previews/radiator/radiator_n3.png",
+   "triangles": 252,
+   "size_kb": 25.6,
+   "bounding_box_m": {
+    "width": 0.888,
+    "height": 0.45,
+    "depth": 0.109
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Radiador de alta capacidade",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "radiator_n4",
+   "name": "High-capacity radiator with oil cooler",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: internal tuning",
+   "description": "Radiator upgrade, rally level (4 of 5)",
+   "file": "models/radiator/radiator_n4.glb",
+   "preview": "previews/radiator/radiator_n4.png",
+   "triangles": 288,
+   "size_kb": 28.6,
+   "bounding_box_m": {
+    "width": 0.928,
+    "height": 0.47,
+    "depth": 0.13
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Radiador de alta capacidade com radiador de óleo",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "radiator_n5",
+   "name": "Competition cooling system (dual radiator and electric fan)",
+   "part_type": "Radiator",
+   "part_type_id": "radiator",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: internal tuning",
+   "description": "Radiator upgrade, full build level (5 of 5)",
+   "file": "models/radiator/radiator_n5.glb",
+   "preview": "previews/radiator/radiator_n5.png",
+   "triangles": 416,
+   "size_kb": 39.3,
+   "bounding_box_m": {
+    "width": 0.928,
+    "height": 0.47,
+    "depth": 0.243
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Arrefecimento de competição (radiador duplo e eletroventilador)",
+   "part_type_pt": "Radiador",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: preparação interna",
+   "description_pt": "Radiador, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "engine_control_unit_stock",
+   "name": "Stock engine control unit",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit: the stock part that comes with the car",
+   "file": "models/engine_control_unit/engine_control_unit_stock.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_stock.png",
+   "triangles": 148,
+   "size_kb": 14.2,
+   "bounding_box_m": {
+    "width": 0.422,
+    "height": 0.063,
+    "depth": 0.15
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Módulo de injeção de fábrica",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção: a peça original que vem no carro"
+  },
+  {
+   "id": "engine_control_unit_n1",
+   "name": "Remap (stage 1)",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit upgrade, street level (1 of 5)",
+   "file": "models/engine_control_unit/engine_control_unit_n1.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_n1.png",
+   "triangles": 262,
+   "size_kb": 24.1,
+   "bounding_box_m": {
+    "width": 0.422,
+    "height": 0.063,
+    "depth": 0.214
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Remapeamento (estágio 1)",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "Rua",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "engine_control_unit_n2",
+   "name": "Remap (stage 2)",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit upgrade, sport level (2 of 5)",
+   "file": "models/engine_control_unit/engine_control_unit_n2.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_n2.png",
+   "triangles": 282,
+   "size_kb": 25.5,
+   "bounding_box_m": {
+    "width": 0.422,
+    "height": 0.063,
+    "depth": 0.214
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Remapeamento (estágio 2)",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "engine_control_unit_n3",
+   "name": "Remap (stage 3)",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit upgrade, competition level (3 of 5)",
+   "file": "models/engine_control_unit/engine_control_unit_n3.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_n3.png",
+   "triangles": 302,
+   "size_kb": 27.9,
+   "bounding_box_m": {
+    "width": 0.422,
+    "height": 0.063,
+    "depth": 0.214
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "light"
+   ],
+   "name_pt": "Remapeamento (estágio 3)",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "Competição",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "engine_control_unit_n4",
+   "name": "Programmable ECU",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit upgrade, rally level (4 of 5)",
+   "file": "models/engine_control_unit/engine_control_unit_n4.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_n4.png",
+   "triangles": 216,
+   "size_kb": 20.6,
+   "bounding_box_m": {
+    "width": 0.437,
+    "height": 0.077,
+    "depth": 0.262
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Injeção programável",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "Rali",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "engine_control_unit_n5",
+   "name": "Programmable ECU with launch control",
+   "part_type": "Engine control unit",
+   "part_type_id": "engine_control_unit",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Engine: electronic fuel injection",
+   "description": "Engine control unit upgrade, full build level (5 of 5)",
+   "file": "models/engine_control_unit/engine_control_unit_n5.glb",
+   "preview": "previews/engine_control_unit/engine_control_unit_n5.png",
+   "triangles": 342,
+   "size_kb": 29.6,
+   "bounding_box_m": {
+    "width": 0.452,
+    "height": 0.077,
+    "depth": 0.331
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Injeção programável com controle de largada",
+   "part_type_pt": "Módulo de injeção",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Motor: injeção eletrônica",
+   "description_pt": "Módulo de injeção, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "turbocharger_stock",
+   "name": "Stock turbocharger",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger: the stock part that comes with the car",
+   "file": "models/turbocharger/turbocharger_stock.glb",
+   "preview": "previews/turbocharger/turbocharger_stock.png",
+   "triangles": 668,
+   "size_kb": 42.9,
+   "bounding_box_m": {
+    "width": 0.303,
+    "height": 0.208,
+    "depth": 0.248
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina de fábrica",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina: a peça original que vem no carro"
+  },
+  {
+   "id": "turbocharger_n1",
+   "name": "Recalibrated turbocharger (more boost)",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger upgrade, street level (1 of 5)",
+   "file": "models/turbocharger/turbocharger_n1.glb",
+   "preview": "previews/turbocharger/turbocharger_n1.png",
+   "triangles": 668,
+   "size_kb": 42.9,
+   "bounding_box_m": {
+    "width": 0.327,
+    "height": 0.225,
+    "depth": 0.267
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina recalibrada (mais pressão)",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "Rua",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "turbocharger_n2",
+   "name": "Larger ball-bearing turbocharger",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger upgrade, sport level (2 of 5)",
+   "file": "models/turbocharger/turbocharger_n2.glb",
+   "preview": "previews/turbocharger/turbocharger_n2.png",
+   "triangles": 668,
+   "size_kb": 42.9,
+   "bounding_box_m": {
+    "width": 0.351,
+    "height": 0.241,
+    "depth": 0.287
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina maior de rolamento",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "turbocharger_n3",
+   "name": "High-flow turbocharger",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger upgrade, competition level (3 of 5)",
+   "file": "models/turbocharger/turbocharger_n3.glb",
+   "preview": "previews/turbocharger/turbocharger_n3.png",
+   "triangles": 684,
+   "size_kb": 44.1,
+   "bounding_box_m": {
+    "width": 0.375,
+    "height": 0.293,
+    "depth": 0.307
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina de alta vazão",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "Competição",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "turbocharger_n4",
+   "name": "High-flow turbocharger with external wastegate",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger upgrade, rally level (4 of 5)",
+   "file": "models/turbocharger/turbocharger_n4.glb",
+   "preview": "previews/turbocharger/turbocharger_n4.png",
+   "triangles": 732,
+   "size_kb": 46.8,
+   "bounding_box_m": {
+    "width": 0.404,
+    "height": 0.312,
+    "depth": 0.35
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina de alta vazão com válvula de alívio externa",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "Rali",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "turbocharger_n5",
+   "name": "Twin-scroll turbocharger",
+   "part_type": "Turbocharger",
+   "part_type_id": "turbocharger",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Turbo and supercharger",
+   "description": "Turbocharger upgrade, full build level (5 of 5)",
+   "file": "models/turbocharger/turbocharger_n5.glb",
+   "preview": "previews/turbocharger/turbocharger_n5.png",
+   "triangles": 744,
+   "size_kb": 47.8,
+   "bounding_box_m": {
+    "width": 0.428,
+    "height": 0.333,
+    "depth": 0.371
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Turbina de dupla entrada",
+   "part_type_pt": "Turbina",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Turbina, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "intercooler_stock",
+   "name": "Stock intercooler",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler: the stock part that comes with the car",
+   "file": "models/intercooler/intercooler_stock.glb",
+   "preview": "previews/intercooler/intercooler_stock.png",
+   "triangles": 272,
+   "size_kb": 26.6,
+   "bounding_box_m": {
+    "width": 0.636,
+    "height": 0.2,
+    "depth": 0.199
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Intercooler de fábrica",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler: a peça original que vem no carro"
+  },
+  {
+   "id": "intercooler_n1",
+   "name": "Larger intercooler",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler upgrade, street level (1 of 5)",
+   "file": "models/intercooler/intercooler_n1.glb",
+   "preview": "previews/intercooler/intercooler_n1.png",
+   "triangles": 272,
+   "size_kb": 26.6,
+   "bounding_box_m": {
+    "width": 0.696,
+    "height": 0.22,
+    "depth": 0.204
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Intercooler maior",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "Rua",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "intercooler_n2",
+   "name": "Front-mount intercooler",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler upgrade, sport level (2 of 5)",
+   "file": "models/intercooler/intercooler_n2.glb",
+   "preview": "previews/intercooler/intercooler_n2.png",
+   "triangles": 272,
+   "size_kb": 26.6,
+   "bounding_box_m": {
+    "width": 0.896,
+    "height": 0.24,
+    "depth": 0.204
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Intercooler frontal",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "intercooler_n3",
+   "name": "Thick-core front-mount intercooler",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler upgrade, competition level (3 of 5)",
+   "file": "models/intercooler/intercooler_n3.glb",
+   "preview": "previews/intercooler/intercooler_n3.png",
+   "triangles": 272,
+   "size_kb": 27.7,
+   "bounding_box_m": {
+    "width": 0.936,
+    "height": 0.26,
+    "depth": 0.219
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Intercooler frontal de colmeia grossa",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "Competição",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "intercooler_n4",
+   "name": "Competition front-mount intercooler",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler upgrade, rally level (4 of 5)",
+   "file": "models/intercooler/intercooler_n4.glb",
+   "preview": "previews/intercooler/intercooler_n4.png",
+   "triangles": 272,
+   "size_kb": 27.7,
+   "bounding_box_m": {
+    "width": 0.976,
+    "height": 0.27,
+    "depth": 0.219
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Intercooler frontal de competição",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "Rali",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "intercooler_n5",
+   "name": "Front-mount intercooler with water spray",
+   "part_type": "Intercooler",
+   "part_type_id": "intercooler",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Turbo and supercharger",
+   "description": "Intercooler upgrade, full build level (5 of 5)",
+   "file": "models/intercooler/intercooler_n5.glb",
+   "preview": "previews/intercooler/intercooler_n5.png",
+   "triangles": 456,
+   "size_kb": 39.5,
+   "bounding_box_m": {
+    "width": 0.996,
+    "height": 0.286,
+    "depth": 0.319
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Intercooler frontal com borrifador de água",
+   "part_type_pt": "Intercooler",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Intercooler, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "supercharger_stock",
+   "name": "Stock supercharger",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger: the stock part that comes with the car",
+   "file": "models/supercharger/supercharger_stock.glb",
+   "preview": "previews/supercharger/supercharger_stock.png",
+   "triangles": 164,
+   "size_kb": 14.5,
+   "bounding_box_m": {
+    "width": 0.41,
+    "height": 0.12,
+    "depth": 0.219
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Compressor mecânico de fábrica",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico: a peça original que vem no carro"
+  },
+  {
+   "id": "supercharger_n1",
+   "name": "Low-pressure lobe supercharger",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger upgrade, street level (1 of 5)",
+   "file": "models/supercharger/supercharger_n1.glb",
+   "preview": "previews/supercharger/supercharger_n1.png",
+   "triangles": 248,
+   "size_kb": 19.9,
+   "bounding_box_m": {
+    "width": 0.383,
+    "height": 0.205,
+    "depth": 0.18
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Compressor de lóbulos de baixa pressão",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "Rua",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "supercharger_n2",
+   "name": "Lobe supercharger",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger upgrade, sport level (2 of 5)",
+   "file": "models/supercharger/supercharger_n2.glb",
+   "preview": "previews/supercharger/supercharger_n2.png",
+   "triangles": 260,
+   "size_kb": 20.9,
+   "bounding_box_m": {
+    "width": 0.423,
+    "height": 0.205,
+    "depth": 0.18
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Compressor de lóbulos",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "supercharger_n3",
+   "name": "Lobe supercharger with intercooler",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger upgrade, competition level (3 of 5)",
+   "file": "models/supercharger/supercharger_n3.glb",
+   "preview": "previews/supercharger/supercharger_n3.png",
+   "triangles": 312,
+   "size_kb": 29.9,
+   "bounding_box_m": {
+    "width": 0.463,
+    "height": 0.278,
+    "depth": 0.218
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Compressor de lóbulos com intercooler",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "Competição",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "supercharger_n4",
+   "name": "Screw supercharger",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger upgrade, rally level (4 of 5)",
+   "file": "models/supercharger/supercharger_n4.glb",
+   "preview": "previews/supercharger/supercharger_n4.png",
+   "triangles": 468,
+   "size_kb": 29.6,
+   "bounding_box_m": {
+    "width": 0.503,
+    "height": 0.221,
+    "depth": 0.203
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Compressor de parafuso",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "Rali",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "supercharger_n5",
+   "name": "Screw supercharger with intercooler",
+   "part_type": "Supercharger",
+   "part_type_id": "supercharger",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Turbo and supercharger",
+   "description": "Supercharger upgrade, full build level (5 of 5)",
+   "file": "models/supercharger/supercharger_n5.glb",
+   "preview": "previews/supercharger/supercharger_n5.png",
+   "triangles": 508,
+   "size_kb": 36.6,
+   "bounding_box_m": {
+    "width": 0.503,
+    "height": 0.294,
+    "depth": 0.23
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Compressor de parafuso com intercooler",
+   "part_type_pt": "Compressor mecânico",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Turbo e compressor",
+   "description_pt": "Compressor mecânico, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "clutch_stock",
+   "name": "Stock clutch",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Transmission",
+   "description": "Clutch: the stock part that comes with the car",
+   "file": "models/clutch/clutch_stock.glb",
+   "preview": "previews/clutch/clutch_stock.png",
+   "triangles": 584,
+   "size_kb": 43,
+   "bounding_box_m": {
+    "width": 0.254,
+    "height": 0.075,
+    "depth": 0.254
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Embreagem de fábrica",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem: a peça original que vem no carro"
+  },
+  {
+   "id": "clutch_n1",
+   "name": "Reinforced clutch (organic disc)",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Transmission",
+   "description": "Clutch upgrade, street level (1 of 5)",
+   "file": "models/clutch/clutch_n1.glb",
+   "preview": "previews/clutch/clutch_n1.png",
+   "triangles": 632,
+   "size_kb": 46.2,
+   "bounding_box_m": {
+    "width": 0.254,
+    "height": 0.075,
+    "depth": 0.254
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Embreagem reforçada (disco orgânico)",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "Rua",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "clutch_n2",
+   "name": "Reinforced pressure plate clutch",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Transmission",
+   "description": "Clutch upgrade, sport level (2 of 5)",
+   "file": "models/clutch/clutch_n2.glb",
+   "preview": "previews/clutch/clutch_n2.png",
+   "triangles": 632,
+   "size_kb": 46.2,
+   "bounding_box_m": {
+    "width": 0.254,
+    "height": 0.075,
+    "depth": 0.254
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Embreagem de platô reforçado",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "clutch_n3",
+   "name": "Cerametallic clutch",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Transmission",
+   "description": "Clutch upgrade, competition level (3 of 5)",
+   "file": "models/clutch/clutch_n3.glb",
+   "preview": "previews/clutch/clutch_n3.png",
+   "triangles": 688,
+   "size_kb": 52.5,
+   "bounding_box_m": {
+    "width": 0.254,
+    "height": 0.075,
+    "depth": 0.254
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Embreagem cerametálica",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "Competição",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "clutch_n4",
+   "name": "Twin-disc cerametallic clutch",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Transmission",
+   "description": "Clutch upgrade, rally level (4 of 5)",
+   "file": "models/clutch/clutch_n4.glb",
+   "preview": "previews/clutch/clutch_n4.png",
+   "triangles": 952,
+   "size_kb": 70.7,
+   "bounding_box_m": {
+    "width": 0.254,
+    "height": 0.089,
+    "depth": 0.254
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Embreagem bidisco cerametálica",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "Rali",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "clutch_n5",
+   "name": "Competition multi-plate clutch",
+   "part_type": "Clutch",
+   "part_type_id": "clutch",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Transmission",
+   "description": "Clutch upgrade, full build level (5 of 5)",
+   "file": "models/clutch/clutch_n5.glb",
+   "preview": "previews/clutch/clutch_n5.png",
+   "triangles": 1480,
+   "size_kb": 107.1,
+   "bounding_box_m": {
+    "width": 0.201,
+    "height": 0.117,
+    "depth": 0.201
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Embreagem multidisco de competição",
+   "part_type_pt": "Embreagem",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Transmissão",
+   "description_pt": "Embreagem, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "gearbox_stock",
+   "name": "Stock gearbox",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Transmission",
+   "description": "Gearbox: the stock part that comes with the car",
+   "file": "models/gearbox/gearbox_stock.glb",
+   "preview": "previews/gearbox/gearbox_stock.png",
+   "triangles": 276,
+   "size_kb": 24.1,
+   "bounding_box_m": {
+    "width": 0.57,
+    "height": 0.582,
+    "depth": 0.348
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Câmbio de fábrica",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio: a peça original que vem no carro"
+  },
+  {
+   "id": "gearbox_n1",
+   "name": "Gearbox with shorter ratios",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Transmission",
+   "description": "Gearbox upgrade, street level (1 of 5)",
+   "file": "models/gearbox/gearbox_n1.glb",
+   "preview": "previews/gearbox/gearbox_n1.png",
+   "triangles": 288,
+   "size_kb": 25.1,
+   "bounding_box_m": {
+    "width": 0.57,
+    "height": 0.552,
+    "depth": 0.348
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Câmbio com relações mais curtas",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Rua",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "gearbox_n2",
+   "name": "Close-ratio gearbox",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Transmission",
+   "description": "Gearbox upgrade, sport level (2 of 5)",
+   "file": "models/gearbox/gearbox_n2.glb",
+   "preview": "previews/gearbox/gearbox_n2.png",
+   "triangles": 288,
+   "size_kb": 25.1,
+   "bounding_box_m": {
+    "width": 0.57,
+    "height": 0.522,
+    "depth": 0.348
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Câmbio de relações fechadas",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "gearbox_n3",
+   "name": "Straight-cut gearbox",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Transmission",
+   "description": "Gearbox upgrade, competition level (3 of 5)",
+   "file": "models/gearbox/gearbox_n3.glb",
+   "preview": "previews/gearbox/gearbox_n3.png",
+   "triangles": 432,
+   "size_kb": 35.5,
+   "bounding_box_m": {
+    "width": 0.57,
+    "height": 0.492,
+    "depth": 0.348
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Câmbio de engates retos",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Competição",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "gearbox_n4",
+   "name": "Straight-cut sequential gearbox",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Transmission",
+   "description": "Gearbox upgrade, rally level (4 of 5)",
+   "file": "models/gearbox/gearbox_n4.glb",
+   "preview": "previews/gearbox/gearbox_n4.png",
+   "triangles": 494,
+   "size_kb": 36.6,
+   "bounding_box_m": {
+    "width": 0.57,
+    "height": 0.624,
+    "depth": 0.348
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Câmbio sequencial de engates retos",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Rali",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "gearbox_n5",
+   "name": "Sequential gearbox with paddle shifters",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Transmission",
+   "description": "Gearbox upgrade, full build level (5 of 5)",
+   "file": "models/gearbox/gearbox_n5.glb",
+   "preview": "previews/gearbox/gearbox_n5.png",
+   "triangles": 542,
+   "size_kb": 43.4,
+   "bounding_box_m": {
+    "width": 0.606,
+    "height": 0.624,
+    "depth": 0.379
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Câmbio sequencial com borboletas",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "gearbox_special",
+   "name": "Reinforced quick-shift gearbox (prize)",
+   "part_type": "Gearbox",
+   "part_type_id": "gearbox",
+   "level": "special",
+   "level_name": "Special",
+   "section": "Transmission",
+   "description": "Gearbox: special prize part, outside the upgrade tree",
+   "file": "models/gearbox/gearbox_special.glb",
+   "preview": "previews/gearbox/gearbox_special.png",
+   "triangles": 542,
+   "size_kb": 43.5,
+   "bounding_box_m": {
+    "width": 0.606,
+    "height": 0.624,
+    "depth": 0.379
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "rubber"
+   ],
+   "name_pt": "Câmbio de engate rápido reforçado (prêmio)",
+   "part_type_pt": "Câmbio",
+   "level_name_pt": "Especial",
+   "section_pt": "Transmissão",
+   "description_pt": "Câmbio: peça especial de prêmio, fora da árvore de melhorias"
+  },
+  {
+   "id": "differential_stock",
+   "name": "Stock differential",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Transmission",
+   "description": "Differential: the stock part that comes with the car",
+   "file": "models/differential/differential_stock.glb",
+   "preview": "previews/differential/differential_stock.png",
+   "triangles": 584,
+   "size_kb": 37.4,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.24,
+    "depth": 0.288
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Diferencial de fábrica",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial: a peça original que vem no carro"
+  },
+  {
+   "id": "differential_n1",
+   "name": "Viscous limited-slip differential",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Transmission",
+   "description": "Differential upgrade, street level (1 of 5)",
+   "file": "models/differential/differential_n1.glb",
+   "preview": "previews/differential/differential_n1.png",
+   "triangles": 584,
+   "size_kb": 37.4,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.24,
+    "depth": 0.288
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Autoblocante viscoso",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "Rua",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "differential_n2",
+   "name": "1-way mechanical limited-slip differential",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Transmission",
+   "description": "Differential upgrade, sport level (2 of 5)",
+   "file": "models/differential/differential_n2.glb",
+   "preview": "previews/differential/differential_n2.png",
+   "triangles": 620,
+   "size_kb": 40.4,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.24,
+    "depth": 0.303
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Autoblocante mecânico de 1 via",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "differential_n3",
+   "name": "1.5-way mechanical limited-slip differential",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Transmission",
+   "description": "Differential upgrade, competition level (3 of 5)",
+   "file": "models/differential/differential_n3.glb",
+   "preview": "previews/differential/differential_n3.png",
+   "triangles": 632,
+   "size_kb": 41.4,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.24,
+    "depth": 0.303
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Autoblocante mecânico de 1,5 via",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "Competição",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "differential_n4",
+   "name": "2-way limited-slip differential",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Transmission",
+   "description": "Differential upgrade, rally level (4 of 5)",
+   "file": "models/differential/differential_n4.glb",
+   "preview": "previews/differential/differential_n4.png",
+   "triangles": 644,
+   "size_kb": 44.2,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.24,
+    "depth": 0.303
+   },
+   "materials": [
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Autoblocante de 2 vias",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "Rali",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "differential_n5",
+   "name": "2-way limited-slip differential with adjustable ramps",
+   "part_type": "Differential",
+   "part_type_id": "differential",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Transmission",
+   "description": "Differential upgrade, full build level (5 of 5)",
+   "file": "models/differential/differential_n5.glb",
+   "preview": "previews/differential/differential_n5.png",
+   "triangles": 688,
+   "size_kb": 47,
+   "bounding_box_m": {
+    "width": 0.59,
+    "height": 0.247,
+    "depth": 0.33
+   },
+   "materials": [
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Autoblocante de 2 vias com rampas reguláveis",
+   "part_type_pt": "Diferencial",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Transmissão",
+   "description_pt": "Diferencial, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "driveshafts_cv_joints_stock",
+   "name": "Stock driveshafts and CV joints",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints: the stock part that comes with the car",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_stock.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_stock.png",
+   "triangles": 616,
+   "size_kb": 45.1,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Semieixos e homocinéticas de fábrica",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas: a peça original que vem no carro"
+  },
+  {
+   "id": "driveshafts_cv_joints_n1",
+   "name": "Reinforced CV joints",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints upgrade, street level (1 of 5)",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_n1.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_n1.png",
+   "triangles": 616,
+   "size_kb": 45.1,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Homocinéticas reforçadas",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "Rua",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "driveshafts_cv_joints_n2",
+   "name": "Reinforced driveshafts",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints upgrade, sport level (2 of 5)",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_n2.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_n2.png",
+   "triangles": 616,
+   "size_kb": 45.1,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Semieixos reforçados",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "driveshafts_cv_joints_n3",
+   "name": "Treated driveshafts with reinforced CV joints",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints upgrade, competition level (3 of 5)",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_n3.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_n3.png",
+   "triangles": 680,
+   "size_kb": 49.9,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Semieixos tratados com homocinéticas reforçadas",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "Competição",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "driveshafts_cv_joints_n4",
+   "name": "Chromoly driveshafts",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints upgrade, rally level (4 of 5)",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_n4.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_n4.png",
+   "triangles": 680,
+   "size_kb": 49.9,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Semieixos de cromo-molibdênio",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "Rali",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "driveshafts_cv_joints_n5",
+   "name": "Competition driveshafts with rally CV joints",
+   "part_type": "Driveshafts and CV joints",
+   "part_type_id": "driveshafts_cv_joints",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Transmission",
+   "description": "Driveshafts and CV joints upgrade, full build level (5 of 5)",
+   "file": "models/driveshafts_cv_joints/driveshafts_cv_joints_n5.glb",
+   "preview": "previews/driveshafts_cv_joints/driveshafts_cv_joints_n5.png",
+   "triangles": 680,
+   "size_kb": 49.9,
+   "bounding_box_m": {
+    "width": 0.94,
+    "height": 0.118,
+    "depth": 0.118
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Semieixos de competição com homocinéticas de rali",
+   "part_type_pt": "Semieixos e homocinéticas",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Transmissão",
+   "description_pt": "Semieixos e homocinéticas, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "springs_stock",
+   "name": "Stock springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Springs: the stock part that comes with the car",
+   "file": "models/springs/springs_stock.glb",
+   "preview": "previews/springs/springs_stock.png",
+   "triangles": 566,
+   "size_kb": 36.6,
+   "bounding_box_m": {
+    "width": 0.147,
+    "height": 0.26,
+    "depth": 0.15
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Molas de fábrica",
+   "part_type_pt": "Molas",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas: a peça original que vem no carro"
+  },
+  {
+   "id": "springs_n1",
+   "name": "Sport springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Springs upgrade, street level (1 of 5)",
+   "file": "models/springs/springs_n1.glb",
+   "preview": "previews/springs/springs_n1.png",
+   "triangles": 566,
+   "size_kb": 36.6,
+   "bounding_box_m": {
+    "width": 0.149,
+    "height": 0.24,
+    "depth": 0.15
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Molas esportivas",
+   "part_type_pt": "Molas",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "springs_n2",
+   "name": "Competition springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Springs upgrade, sport level (2 of 5)",
+   "file": "models/springs/springs_n2.glb",
+   "preview": "previews/springs/springs_n2.png",
+   "triangles": 606,
+   "size_kb": 38.7,
+   "bounding_box_m": {
+    "width": 0.151,
+    "height": 0.24,
+    "depth": 0.151
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Molas de competição",
+   "part_type_pt": "Molas",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "springs_n3",
+   "name": "Rally springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Springs upgrade, competition level (3 of 5)",
+   "file": "models/springs/springs_n3.glb",
+   "preview": "previews/springs/springs_n3.png",
+   "triangles": 646,
+   "size_kb": 41,
+   "bounding_box_m": {
+    "width": 0.153,
+    "height": 0.26,
+    "depth": 0.153
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Molas de rali",
+   "part_type_pt": "Molas",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "springs_n4",
+   "name": "Long-travel rally springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Springs upgrade, rally level (4 of 5)",
+   "file": "models/springs/springs_n4.glb",
+   "preview": "previews/springs/springs_n4.png",
+   "triangles": 932,
+   "size_kb": 57.4,
+   "bounding_box_m": {
+    "width": 0.152,
+    "height": 0.36,
+    "depth": 0.154
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Molas de rali de curso longo",
+   "part_type_pt": "Molas",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "springs_n5",
+   "name": "Progressive rally springs",
+   "part_type": "Springs",
+   "part_type_id": "springs",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Springs upgrade, full build level (5 of 5)",
+   "file": "models/springs/springs_n5.glb",
+   "preview": "previews/springs/springs_n5.png",
+   "triangles": 1012,
+   "size_kb": 61.9,
+   "bounding_box_m": {
+    "width": 0.152,
+    "height": 0.38,
+    "depth": 0.153
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Molas progressivas de rali",
+   "part_type_pt": "Molas",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Molas, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "shock_absorbers_stock",
+   "name": "Stock shock absorbers",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers: the stock part that comes with the car",
+   "file": "models/shock_absorbers/shock_absorbers_stock.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_stock.png",
+   "triangles": 180,
+   "size_kb": 19.7,
+   "bounding_box_m": {
+    "width": 0.046,
+    "height": 0.531,
+    "depth": 0.048
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores de fábrica",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores: a peça original que vem no carro"
+  },
+  {
+   "id": "shock_absorbers_n1",
+   "name": "Pressurized shock absorbers",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers upgrade, street level (1 of 5)",
+   "file": "models/shock_absorbers/shock_absorbers_n1.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_n1.png",
+   "triangles": 220,
+   "size_kb": 21.9,
+   "bounding_box_m": {
+    "width": 0.059,
+    "height": 0.531,
+    "depth": 0.062
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores pressurizados",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "shock_absorbers_n2",
+   "name": "1-way adjustable shock absorbers",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers upgrade, sport level (2 of 5)",
+   "file": "models/shock_absorbers/shock_absorbers_n2.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_n2.png",
+   "triangles": 252,
+   "size_kb": 23.8,
+   "bounding_box_m": {
+    "width": 0.065,
+    "height": 0.531,
+    "depth": 0.08
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores com regulagem de 1 via",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "shock_absorbers_n3",
+   "name": "2-way shock absorbers",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers upgrade, competition level (3 of 5)",
+   "file": "models/shock_absorbers/shock_absorbers_n3.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_n3.png",
+   "triangles": 284,
+   "size_kb": 24.5,
+   "bounding_box_m": {
+    "width": 0.07,
+    "height": 0.531,
+    "depth": 0.086
+   },
+   "materials": [
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores de 2 vias",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "shock_absorbers_n4",
+   "name": "2-way shock absorbers with reservoir",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers upgrade, rally level (4 of 5)",
+   "file": "models/shock_absorbers/shock_absorbers_n4.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_n4.png",
+   "triangles": 336,
+   "size_kb": 27.7,
+   "bounding_box_m": {
+    "width": 0.119,
+    "height": 0.531,
+    "depth": 0.092
+   },
+   "materials": [
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores de 2 vias com reservatório",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "shock_absorbers_n5",
+   "name": "3-way rally shock absorbers",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers upgrade, full build level (5 of 5)",
+   "file": "models/shock_absorbers/shock_absorbers_n5.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_n5.png",
+   "triangles": 432,
+   "size_kb": 34.4,
+   "bounding_box_m": {
+    "width": 0.223,
+    "height": 0.531,
+    "depth": 0.127
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores de 3 vias de rali",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "shock_absorbers_special",
+   "name": "Shock absorbers with custom valving (prize)",
+   "part_type": "Shock absorbers",
+   "part_type_id": "shock_absorbers",
+   "level": "special",
+   "level_name": "Special",
+   "section": "Suspension and chassis",
+   "description": "Shock absorbers: special prize part, outside the upgrade tree",
+   "file": "models/shock_absorbers/shock_absorbers_special.glb",
+   "preview": "previews/shock_absorbers/shock_absorbers_special.png",
+   "triangles": 432,
+   "size_kb": 34.4,
+   "bounding_box_m": {
+    "width": 0.223,
+    "height": 0.531,
+    "depth": 0.127
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Amortecedores com válvulas sob medida (prêmio)",
+   "part_type_pt": "Amortecedores",
+   "level_name_pt": "Especial",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Amortecedores: peça especial de prêmio, fora da árvore de melhorias"
+  },
+  {
+   "id": "anti_roll_bars_stock",
+   "name": "Stock anti-roll bars",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars: the stock part that comes with the car",
+   "file": "models/anti_roll_bars/anti_roll_bars_stock.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_stock.png",
+   "triangles": 284,
+   "size_kb": 24.2,
+   "bounding_box_m": {
+    "width": 0.649,
+    "height": 0.199,
+    "depth": 0.259
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Barras estabilizadoras de fábrica",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras: a peça original que vem no carro"
+  },
+  {
+   "id": "anti_roll_bars_n1",
+   "name": "Thicker bars",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars upgrade, street level (1 of 5)",
+   "file": "models/anti_roll_bars/anti_roll_bars_n1.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_n1.png",
+   "triangles": 284,
+   "size_kb": 24.2,
+   "bounding_box_m": {
+    "width": 0.649,
+    "height": 0.199,
+    "depth": 0.259
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Barras mais grossas",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "anti_roll_bars_n2",
+   "name": "Adjustable bars",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars upgrade, sport level (2 of 5)",
+   "file": "models/anti_roll_bars/anti_roll_bars_n2.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_n2.png",
+   "triangles": 452,
+   "size_kb": 35.9,
+   "bounding_box_m": {
+    "width": 0.649,
+    "height": 0.199,
+    "depth": 0.27
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Barras reguláveis",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "anti_roll_bars_n3",
+   "name": "Tubular adjustable bars",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars upgrade, competition level (3 of 5)",
+   "file": "models/anti_roll_bars/anti_roll_bars_n3.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_n3.png",
+   "triangles": 452,
+   "size_kb": 37,
+   "bounding_box_m": {
+    "width": 0.652,
+    "height": 0.199,
+    "depth": 0.27
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Barras reguláveis tubulares",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "anti_roll_bars_n4",
+   "name": "Tubular bars with competition bushings",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars upgrade, rally level (4 of 5)",
+   "file": "models/anti_roll_bars/anti_roll_bars_n4.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_n4.png",
+   "triangles": 452,
+   "size_kb": 33.3,
+   "bounding_box_m": {
+    "width": 0.652,
+    "height": 0.199,
+    "depth": 0.27
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Barras tubulares com buchas de competição",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "anti_roll_bars_n5",
+   "name": "Quick-adjust bars",
+   "part_type": "Anti-roll bars",
+   "part_type_id": "anti_roll_bars",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Anti-roll bars upgrade, full build level (5 of 5)",
+   "file": "models/anti_roll_bars/anti_roll_bars_n5.glb",
+   "preview": "previews/anti_roll_bars/anti_roll_bars_n5.png",
+   "triangles": 516,
+   "size_kb": 37,
+   "bounding_box_m": {
+    "width": 0.68,
+    "height": 0.201,
+    "depth": 0.27
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Barras de regulagem rápida",
+   "part_type_pt": "Barras estabilizadoras",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Barras estabilizadoras, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "skid_plate_stock",
+   "name": "Stock skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Skid plate: the stock part that comes with the car",
+   "file": "models/skid_plate/skid_plate_stock.glb",
+   "preview": "previews/skid_plate/skid_plate_stock.png",
+   "triangles": 180,
+   "size_kb": 17.7,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.155,
+    "depth": 0.825
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Protetor de cárter de fábrica",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter: a peça original que vem no carro"
+  },
+  {
+   "id": "skid_plate_n1",
+   "name": "Steel skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Skid plate upgrade, street level (1 of 5)",
+   "file": "models/skid_plate/skid_plate_n1.glb",
+   "preview": "previews/skid_plate/skid_plate_n1.png",
+   "triangles": 244,
+   "size_kb": 21.3,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.156,
+    "depth": 0.826
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Protetor de aço",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "skid_plate_n2",
+   "name": "Thick steel skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Skid plate upgrade, sport level (2 of 5)",
+   "file": "models/skid_plate/skid_plate_n2.glb",
+   "preview": "previews/skid_plate/skid_plate_n2.png",
+   "triangles": 244,
+   "size_kb": 21.3,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.158,
+    "depth": 0.828
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Protetor de aço grosso",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "skid_plate_n3",
+   "name": "Aluminum skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Skid plate upgrade, competition level (3 of 5)",
+   "file": "models/skid_plate/skid_plate_n3.glb",
+   "preview": "previews/skid_plate/skid_plate_n3.png",
+   "triangles": 308,
+   "size_kb": 26.1,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.157,
+    "depth": 0.827
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Protetor de alumínio",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "skid_plate_n4",
+   "name": "Thick aluminum skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Skid plate upgrade, rally level (4 of 5)",
+   "file": "models/skid_plate/skid_plate_n4.glb",
+   "preview": "previews/skid_plate/skid_plate_n4.png",
+   "triangles": 332,
+   "size_kb": 28.1,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.16,
+    "depth": 0.829
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Protetor de alumínio grosso",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "skid_plate_n5",
+   "name": "Composite skid plate",
+   "part_type": "Skid plate",
+   "part_type_id": "skid_plate",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Skid plate upgrade, full build level (5 of 5)",
+   "file": "models/skid_plate/skid_plate_n5.glb",
+   "preview": "previews/skid_plate/skid_plate_n5.png",
+   "triangles": 396,
+   "size_kb": 33.5,
+   "bounding_box_m": {
+    "width": 0.7,
+    "height": 0.158,
+    "depth": 0.828
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Protetor de compósito",
+   "part_type_pt": "Protetor de cárter",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Protetor de cárter, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "roll_cage_stock",
+   "name": "Stock roll cage",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Roll cage: the stock part that comes with the car",
+   "file": "models/roll_cage/roll_cage_stock.glb",
+   "preview": "previews/roll_cage/roll_cage_stock.png",
+   "triangles": 68,
+   "size_kb": 13.2,
+   "bounding_box_m": {
+    "width": 1.26,
+    "height": 1.075,
+    "depth": 0.192
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Gaiola de segurança de fábrica",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança: a peça original que vem no carro"
+  },
+  {
+   "id": "roll_cage_n1",
+   "name": "Bolt-in roll bar",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Roll cage upgrade, street level (1 of 5)",
+   "file": "models/roll_cage/roll_cage_n1.glb",
+   "preview": "previews/roll_cage/roll_cage_n1.png",
+   "triangles": 564,
+   "size_kb": 41.6,
+   "bounding_box_m": {
+    "width": 1.3,
+    "height": 1.08,
+    "depth": 1
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Santo-antônio parafusado",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "roll_cage_n2",
+   "name": "Bolt-in 4-point cage",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Roll cage upgrade, sport level (2 of 5)",
+   "file": "models/roll_cage/roll_cage_n2.glb",
+   "preview": "previews/roll_cage/roll_cage_n2.png",
+   "triangles": 584,
+   "size_kb": 43.1,
+   "bounding_box_m": {
+    "width": 1.3,
+    "height": 1.083,
+    "depth": 1
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Gaiola parafusada de 4 pontos",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "roll_cage_n3",
+   "name": "Bolt-in 6-point cage",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Roll cage upgrade, competition level (3 of 5)",
+   "file": "models/roll_cage/roll_cage_n3.glb",
+   "preview": "previews/roll_cage/roll_cage_n3.png",
+   "triangles": 908,
+   "size_kb": 65.2,
+   "bounding_box_m": {
+    "width": 1.3,
+    "height": 1.086,
+    "depth": 2.3
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Gaiola parafusada de 6 pontos",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "roll_cage_n4",
+   "name": "Welded multi-point cage",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Roll cage upgrade, rally level (4 of 5)",
+   "file": "models/roll_cage/roll_cage_n4.glb",
+   "preview": "previews/roll_cage/roll_cage_n4.png",
+   "triangles": 452,
+   "size_kb": 35.4,
+   "bounding_box_m": {
+    "width": 1.3,
+    "height": 1.089,
+    "depth": 2.3
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Gaiola soldada multiponto",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "roll_cage_n5",
+   "name": "Integrated chromoly cage",
+   "part_type": "Roll cage",
+   "part_type_id": "roll_cage",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Roll cage upgrade, full build level (5 of 5)",
+   "file": "models/roll_cage/roll_cage_n5.glb",
+   "preview": "previews/roll_cage/roll_cage_n5.png",
+   "triangles": 596,
+   "size_kb": 44.2,
+   "bounding_box_m": {
+    "width": 1.3,
+    "height": 1.089,
+    "depth": 2.3
+   },
+   "materials": [
+    "gloss"
+   ],
+   "name_pt": "Gaiola integrada de cromo-molibdênio",
+   "part_type_pt": "Gaiola de segurança",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Gaiola de segurança, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_stock",
+   "name": "Stock weight reduction kit",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit: the stock part that comes with the car",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_stock.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_stock.png",
+   "triangles": 148,
+   "size_kb": 15.1,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Alívio de peso de fábrica",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso: a peça original que vem no carro"
+  },
+  {
+   "id": "weight_reduction_kit_n1",
+   "name": "Stripped interior",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit upgrade, street level (1 of 5)",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_n1.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_n1.png",
+   "triangles": 136,
+   "size_kb": 14,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Sem acabamento interno",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Rua",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_n2",
+   "name": "Rear seat and trim removed",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit upgrade, sport level (2 of 5)",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_n2.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_n2.png",
+   "triangles": 144,
+   "size_kb": 14.7,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Sem banco traseiro e forrações",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_n3",
+   "name": "Fiber panels",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit upgrade, competition level (3 of 5)",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_n3.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_n3.png",
+   "triangles": 204,
+   "size_kb": 20.6,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Painéis em fibra",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Competição",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_n4",
+   "name": "Polycarbonate windows",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit upgrade, rally level (4 of 5)",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_n4.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_n4.png",
+   "triangles": 272,
+   "size_kb": 25.4,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Vidros de policarbonato",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Rali",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_n5",
+   "name": "Complete lightweight shell",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit upgrade, full build level (5 of 5)",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_n5.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_n5.png",
+   "triangles": 412,
+   "size_kb": 34.8,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Carroceria aliviada completa",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "weight_reduction_kit_special",
+   "name": "Weight reduction with reinforcement in the right places (prize)",
+   "part_type": "Weight reduction kit",
+   "part_type_id": "weight_reduction_kit",
+   "level": "special",
+   "level_name": "Special",
+   "section": "Suspension and chassis",
+   "description": "Weight reduction kit: special prize part, outside the upgrade tree",
+   "file": "models/weight_reduction_kit/weight_reduction_kit_special.glb",
+   "preview": "previews/weight_reduction_kit/weight_reduction_kit_special.png",
+   "triangles": 412,
+   "size_kb": 34.8,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.97,
+    "depth": 0.725
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Alívio com reforço nos pontos certos (prêmio)",
+   "part_type_pt": "Alívio de peso",
+   "level_name_pt": "Especial",
+   "section_pt": "Suspensão e chassi",
+   "description_pt": "Alívio de peso: peça especial de prêmio, fora da árvore de melhorias"
+  },
+  {
+   "id": "brake_pads_stock",
+   "name": "Stock brake pads",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Brakes",
+   "description": "Brake pads: the stock part that comes with the car",
+   "file": "models/brake_pads/brake_pads_stock.glb",
+   "preview": "previews/brake_pads/brake_pads_stock.png",
+   "triangles": 128,
+   "size_kb": 14.2,
+   "bounding_box_m": {
+    "width": 0.19,
+    "height": 0.058,
+    "depth": 0.09
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Pastilhas de freio de fábrica",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio: a peça original que vem no carro"
+  },
+  {
+   "id": "brake_pads_n1",
+   "name": "High-friction pads",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Brakes",
+   "description": "Brake pads upgrade, street level (1 of 5)",
+   "file": "models/brake_pads/brake_pads_n1.glb",
+   "preview": "previews/brake_pads/brake_pads_n1.png",
+   "triangles": 128,
+   "size_kb": 14.2,
+   "bounding_box_m": {
+    "width": 0.19,
+    "height": 0.058,
+    "depth": 0.094
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Pastilhas de alto atrito",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "Rua",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "brake_pads_n2",
+   "name": "Sport pads",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Brakes",
+   "description": "Brake pads upgrade, sport level (2 of 5)",
+   "file": "models/brake_pads/brake_pads_n2.glb",
+   "preview": "previews/brake_pads/brake_pads_n2.png",
+   "triangles": 128,
+   "size_kb": 14.2,
+   "bounding_box_m": {
+    "width": 0.19,
+    "height": 0.058,
+    "depth": 0.098
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Pastilhas esportivas",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "brake_pads_n3",
+   "name": "Competition pads",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Brakes",
+   "description": "Brake pads upgrade, competition level (3 of 5)",
+   "file": "models/brake_pads/brake_pads_n3.glb",
+   "preview": "previews/brake_pads/brake_pads_n3.png",
+   "triangles": 152,
+   "size_kb": 17.3,
+   "bounding_box_m": {
+    "width": 0.19,
+    "height": 0.058,
+    "depth": 0.104
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Pastilhas de competição",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "Competição",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "brake_pads_n4",
+   "name": "Competition gravel pads",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Brakes",
+   "description": "Brake pads upgrade, rally level (4 of 5)",
+   "file": "models/brake_pads/brake_pads_n4.glb",
+   "preview": "previews/brake_pads/brake_pads_n4.png",
+   "triangles": 200,
+   "size_kb": 21.4,
+   "bounding_box_m": {
+    "width": 0.19,
+    "height": 0.058,
+    "depth": 0.109
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Pastilhas de competição para terra",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "Rali",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "brake_pads_n5",
+   "name": "Rally pads (bite when cold)",
+   "part_type": "Brake pads",
+   "part_type_id": "brake_pads",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Brakes",
+   "description": "Brake pads upgrade, full build level (5 of 5)",
+   "file": "models/brake_pads/brake_pads_n5.glb",
+   "preview": "previews/brake_pads/brake_pads_n5.png",
+   "triangles": 172,
+   "size_kb": 18.9,
+   "bounding_box_m": {
+    "width": 0.237,
+    "height": 0.133,
+    "depth": 0.108
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Pastilhas de rali (mordem a frio)",
+   "part_type_pt": "Pastilhas de freio",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Freios",
+   "description_pt": "Pastilhas de freio, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "brake_discs_calipers_stock",
+   "name": "Stock discs and calipers",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Brakes",
+   "description": "Brake discs and calipers: the stock part that comes with the car",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_stock.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_stock.png",
+   "triangles": 336,
+   "size_kb": 23.7,
+   "bounding_box_m": {
+    "width": 0.091,
+    "height": 0.276,
+    "depth": 0.257
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Discos e pinças de fábrica",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças: a peça original que vem no carro"
+  },
+  {
+   "id": "brake_discs_calipers_n1",
+   "name": "Slotted discs",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Brakes",
+   "description": "Brake discs and calipers upgrade, street level (1 of 5)",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_n1.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_n1.png",
+   "triangles": 408,
+   "size_kb": 29.7,
+   "bounding_box_m": {
+    "width": 0.091,
+    "height": 0.298,
+    "depth": 0.281
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Discos ranhurados",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "Rua",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "brake_discs_calipers_n2",
+   "name": "Larger vented discs",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Brakes",
+   "description": "Brake discs and calipers upgrade, sport level (2 of 5)",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_n2.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_n2.png",
+   "triangles": 568,
+   "size_kb": 37.7,
+   "bounding_box_m": {
+    "width": 0.105,
+    "height": 0.32,
+    "depth": 0.304
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Discos ventilados maiores",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "brake_discs_calipers_n3",
+   "name": "Vented discs with 4-piston caliper",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Brakes",
+   "description": "Brake discs and calipers upgrade, competition level (3 of 5)",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_n3.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_n3.png",
+   "triangles": 604,
+   "size_kb": 41.4,
+   "bounding_box_m": {
+    "width": 0.105,
+    "height": 0.353,
+    "depth": 0.328
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Discos ventilados com pinça de 4 pistões",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "Competição",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "brake_discs_calipers_n4",
+   "name": "Floating discs with 4-piston caliper",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Brakes",
+   "description": "Brake discs and calipers upgrade, rally level (4 of 5)",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_n4.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_n4.png",
+   "triangles": 844,
+   "size_kb": 57.7,
+   "bounding_box_m": {
+    "width": 0.105,
+    "height": 0.375,
+    "depth": 0.352
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Discos flutuantes com pinça de 4 pistões",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "Rali",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "brake_discs_calipers_n5",
+   "name": "Floating discs with 6-piston caliper",
+   "part_type": "Brake discs and calipers",
+   "part_type_id": "brake_discs_calipers",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Brakes",
+   "description": "Brake discs and calipers upgrade, full build level (5 of 5)",
+   "file": "models/brake_discs_calipers/brake_discs_calipers_n5.glb",
+   "preview": "previews/brake_discs_calipers/brake_discs_calipers_n5.png",
+   "triangles": 844,
+   "size_kb": 57.7,
+   "bounding_box_m": {
+    "width": 0.105,
+    "height": 0.405,
+    "depth": 0.375
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Discos flutuantes com pinça de 6 pistões",
+   "part_type_pt": "Discos e pinças",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Freios",
+   "description_pt": "Discos e pinças, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "brake_bias_stock",
+   "name": "Stock brake bias",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Brakes",
+   "description": "Brake bias: the stock part that comes with the car",
+   "file": "models/brake_bias/brake_bias_stock.glb",
+   "preview": "previews/brake_bias/brake_bias_stock.png",
+   "triangles": 96,
+   "size_kb": 11.7,
+   "bounding_box_m": {
+    "width": 0.3,
+    "height": 0.07,
+    "depth": 0.2
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Balanço de freio de fábrica",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio: a peça original que vem no carro"
+  },
+  {
+   "id": "brake_bias_n1",
+   "name": "Proportioning valve on the floor",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Brakes",
+   "description": "Brake bias upgrade, street level (1 of 5)",
+   "file": "models/brake_bias/brake_bias_n1.glb",
+   "preview": "previews/brake_bias/brake_bias_n1.png",
+   "triangles": 136,
+   "size_kb": 13.9,
+   "bounding_box_m": {
+    "width": 0.3,
+    "height": 0.07,
+    "depth": 0.2
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Válvula reguladora no assoalho",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "Rua",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "brake_bias_n2",
+   "name": "Proportioning valve on the dash",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Brakes",
+   "description": "Brake bias upgrade, sport level (2 of 5)",
+   "file": "models/brake_bias/brake_bias_n2.glb",
+   "preview": "previews/brake_bias/brake_bias_n2.png",
+   "triangles": 142,
+   "size_kb": 12.8,
+   "bounding_box_m": {
+    "width": 0.23,
+    "height": 0.124,
+    "depth": 0.217
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Válvula reguladora no painel",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "brake_bias_n3",
+   "name": "Pedal box with balance bar",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Brakes",
+   "description": "Brake bias upgrade, competition level (3 of 5)",
+   "file": "models/brake_bias/brake_bias_n3.glb",
+   "preview": "previews/brake_bias/brake_bias_n3.png",
+   "triangles": 260,
+   "size_kb": 22,
+   "bounding_box_m": {
+    "width": 0.34,
+    "height": 0.34,
+    "depth": 0.33
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Pedaleira com barra de balanço",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "Competição",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "brake_bias_n4",
+   "name": "Competition pedal box",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Brakes",
+   "description": "Brake bias upgrade, rally level (4 of 5)",
+   "file": "models/brake_bias/brake_bias_n4.glb",
+   "preview": "previews/brake_bias/brake_bias_n4.png",
+   "triangles": 260,
+   "size_kb": 22,
+   "bounding_box_m": {
+    "width": 0.34,
+    "height": 0.34,
+    "depth": 0.33
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Pedaleira de competição",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "Rali",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "brake_bias_n5",
+   "name": "Competition pedal box with dash-mounted adjustment",
+   "part_type": "Brake bias",
+   "part_type_id": "brake_bias",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Brakes",
+   "description": "Brake bias upgrade, full build level (5 of 5)",
+   "file": "models/brake_bias/brake_bias_n5.glb",
+   "preview": "previews/brake_bias/brake_bias_n5.png",
+   "triangles": 332,
+   "size_kb": 28.2,
+   "bounding_box_m": {
+    "width": 0.43,
+    "height": 0.38,
+    "depth": 0.37
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Pedaleira de competição com regulagem no painel",
+   "part_type_pt": "Balanço de freio",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Freios",
+   "description_pt": "Balanço de freio, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "handbrake_stock",
+   "name": "Stock handbrake",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Brakes",
+   "description": "Handbrake: the stock part that comes with the car",
+   "file": "models/handbrake/handbrake_stock.glb",
+   "preview": "previews/handbrake/handbrake_stock.png",
+   "triangles": 184,
+   "size_kb": 19,
+   "bounding_box_m": {
+    "width": 0.13,
+    "height": 0.17,
+    "depth": 0.782
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Freio de mão de fábrica",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão: a peça original que vem no carro"
+  },
+  {
+   "id": "handbrake_n1",
+   "name": "Reinforced handbrake",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Brakes",
+   "description": "Handbrake upgrade, street level (1 of 5)",
+   "file": "models/handbrake/handbrake_n1.glb",
+   "preview": "previews/handbrake/handbrake_n1.png",
+   "triangles": 184,
+   "size_kb": 18.9,
+   "bounding_box_m": {
+    "width": 0.13,
+    "height": 0.17,
+    "depth": 0.782
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Freio de mão reforçado",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "Rua",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "handbrake_n2",
+   "name": "Handbrake with competition cable",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Brakes",
+   "description": "Handbrake upgrade, sport level (2 of 5)",
+   "file": "models/handbrake/handbrake_n2.glb",
+   "preview": "previews/handbrake/handbrake_n2.png",
+   "triangles": 184,
+   "size_kb": 18.9,
+   "bounding_box_m": {
+    "width": 0.13,
+    "height": 0.17,
+    "depth": 0.782
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Freio de mão com cabo de competição",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "handbrake_n3",
+   "name": "Hydraulic handbrake (vertical lever)",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Brakes",
+   "description": "Handbrake upgrade, competition level (3 of 5)",
+   "file": "models/handbrake/handbrake_n3.glb",
+   "preview": "previews/handbrake/handbrake_n3.png",
+   "triangles": 242,
+   "size_kb": 19.6,
+   "bounding_box_m": {
+    "width": 0.204,
+    "height": 0.457,
+    "depth": 0.524
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Freio de mão hidráulico (alavanca vertical)",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "Competição",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "handbrake_n4",
+   "name": "Competition hydraulic handbrake",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Brakes",
+   "description": "Handbrake upgrade, rally level (4 of 5)",
+   "file": "models/handbrake/handbrake_n4.glb",
+   "preview": "previews/handbrake/handbrake_n4.png",
+   "triangles": 274,
+   "size_kb": 21.4,
+   "bounding_box_m": {
+    "width": 0.204,
+    "height": 0.497,
+    "depth": 0.524
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Freio de mão hidráulico de competição",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "Rali",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "handbrake_n5",
+   "name": "Hydraulic handbrake with center differential disconnect",
+   "part_type": "Handbrake",
+   "part_type_id": "handbrake",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Brakes",
+   "description": "Handbrake upgrade, full build level (5 of 5)",
+   "file": "models/handbrake/handbrake_n5.glb",
+   "preview": "previews/handbrake/handbrake_n5.png",
+   "triangles": 326,
+   "size_kb": 24.8,
+   "bounding_box_m": {
+    "width": 0.204,
+    "height": 0.558,
+    "depth": 0.529
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Hidráulico com desacoplamento do diferencial central",
+   "part_type_pt": "Freio de mão",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Freios",
+   "description_pt": "Freio de mão, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "rear_wing_stock",
+   "name": "Stock rear wing",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing: the stock part that comes with the car",
+   "file": "models/rear_wing/rear_wing_stock.glb",
+   "preview": "previews/rear_wing/rear_wing_stock.png",
+   "triangles": 24,
+   "size_kb": 6.1,
+   "bounding_box_m": {
+    "width": 1,
+    "height": 0.09,
+    "depth": 0.315
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Aerofólio traseiro de fábrica",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro: a peça original que vem no carro"
+  },
+  {
+   "id": "rear_wing_n1",
+   "name": "Roof spoiler",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing upgrade, street level (1 of 5)",
+   "file": "models/rear_wing/rear_wing_n1.glb",
+   "preview": "previews/rear_wing/rear_wing_n1.png",
+   "triangles": 48,
+   "size_kb": 10.9,
+   "bounding_box_m": {
+    "width": 1.05,
+    "height": 0.121,
+    "depth": 0.385
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Aerofólio de teto",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "Rua",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "rear_wing_n2",
+   "name": "Extended roof spoiler",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing upgrade, sport level (2 of 5)",
+   "file": "models/rear_wing/rear_wing_n2.glb",
+   "preview": "previews/rear_wing/rear_wing_n2.png",
+   "triangles": 72,
+   "size_kb": 12.9,
+   "bounding_box_m": {
+    "width": 1.15,
+    "height": 0.146,
+    "depth": 0.43
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Aerofólio de teto ampliado",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "rear_wing_n3",
+   "name": "Adjustable rear wing",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing upgrade, competition level (3 of 5)",
+   "file": "models/rear_wing/rear_wing_n3.glb",
+   "preview": "previews/rear_wing/rear_wing_n3.png",
+   "triangles": 208,
+   "size_kb": 20.6,
+   "bounding_box_m": {
+    "width": 1.212,
+    "height": 0.3,
+    "depth": 0.32
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Aerofólio regulável",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "Competição",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "rear_wing_n4",
+   "name": "Competition rear wing",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing upgrade, rally level (4 of 5)",
+   "file": "models/rear_wing/rear_wing_n4.glb",
+   "preview": "previews/rear_wing/rear_wing_n4.png",
+   "triangles": 100,
+   "size_kb": 14,
+   "bounding_box_m": {
+    "width": 1.312,
+    "height": 0.34,
+    "depth": 0.36
+   },
+   "materials": [
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Aerofólio de competição",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "Rali",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "rear_wing_n5",
+   "name": "Carbon competition rear wing",
+   "part_type": "Rear wing",
+   "part_type_id": "rear_wing",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Bodywork and aerodynamics",
+   "description": "Rear wing upgrade, full build level (5 of 5)",
+   "file": "models/rear_wing/rear_wing_n5.glb",
+   "preview": "previews/rear_wing/rear_wing_n5.png",
+   "triangles": 100,
+   "size_kb": 14,
+   "bounding_box_m": {
+    "width": 1.372,
+    "height": 0.38,
+    "depth": 0.38
+   },
+   "materials": [
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Aerofólio de competição em carbono",
+   "part_type_pt": "Aerofólio traseiro",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Aerofólio traseiro, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "front_bumper_stock",
+   "name": "Stock front bumper",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper: the stock part that comes with the car",
+   "file": "models/front_bumper/front_bumper_stock.glb",
+   "preview": "previews/front_bumper/front_bumper_stock.png",
+   "triangles": 56,
+   "size_kb": 8.5,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.42,
+    "depth": 0.183
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Para-choque dianteiro de fábrica",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro: a peça original que vem no carro"
+  },
+  {
+   "id": "front_bumper_n1",
+   "name": "Sport bumper",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper upgrade, street level (1 of 5)",
+   "file": "models/front_bumper/front_bumper_n1.glb",
+   "preview": "previews/front_bumper/front_bumper_n1.png",
+   "triangles": 68,
+   "size_kb": 9.5,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.42,
+    "depth": 0.2
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Para-choque esportivo",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "Rua",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "front_bumper_n2",
+   "name": "Bumper with splitter",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper upgrade, sport level (2 of 5)",
+   "file": "models/front_bumper/front_bumper_n2.glb",
+   "preview": "previews/front_bumper/front_bumper_n2.png",
+   "triangles": 104,
+   "size_kb": 12.5,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.426,
+    "depth": 0.29
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Para-choque com defletor",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "front_bumper_n3",
+   "name": "Bumper with splitter and reinforcement",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper upgrade, competition level (3 of 5)",
+   "file": "models/front_bumper/front_bumper_n3.glb",
+   "preview": "previews/front_bumper/front_bumper_n3.png",
+   "triangles": 160,
+   "size_kb": 17.9,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.426,
+    "depth": 0.36
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Para-choque com defletor e reforço",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "Competição",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "front_bumper_n4",
+   "name": "Reinforced rally bumper",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper upgrade, rally level (4 of 5)",
+   "file": "models/front_bumper/front_bumper_n4.glb",
+   "preview": "previews/front_bumper/front_bumper_n4.png",
+   "triangles": 196,
+   "size_kb": 22.7,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.446,
+    "depth": 0.36
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Para-choque de rali reforçado",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "Rali",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "front_bumper_n5",
+   "name": "Fiber rally bumper with reinforcement",
+   "part_type": "Front bumper",
+   "part_type_id": "front_bumper",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Bodywork and aerodynamics",
+   "description": "Front bumper upgrade, full build level (5 of 5)",
+   "file": "models/front_bumper/front_bumper_n5.glb",
+   "preview": "previews/front_bumper/front_bumper_n5.png",
+   "triangles": 208,
+   "size_kb": 23.7,
+   "bounding_box_m": {
+    "width": 1.6,
+    "height": 0.446,
+    "depth": 0.36
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon"
+   ],
+   "name_pt": "Para-choque de rali em fibra com reforço",
+   "part_type_pt": "Para-choque dianteiro",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-choque dianteiro, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "auxiliary_lights_stock",
+   "name": "Stock auxiliary lights",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights: the stock part that comes with the car",
+   "file": "models/auxiliary_lights/auxiliary_lights_stock.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_stock.png",
+   "triangles": 60,
+   "size_kb": 11.9,
+   "bounding_box_m": {
+    "width": 0.8,
+    "height": 0.16,
+    "depth": 0.088
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Faróis auxiliares de fábrica",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares: a peça original que vem no carro"
+  },
+  {
+   "id": "auxiliary_lights_n1",
+   "name": "Two driving lights",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights upgrade, street level (1 of 5)",
+   "file": "models/auxiliary_lights/auxiliary_lights_n1.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_n1.png",
+   "triangles": 304,
+   "size_kb": 23.9,
+   "bounding_box_m": {
+    "width": 0.72,
+    "height": 0.197,
+    "depth": 0.132
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Dois faróis de milha",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "Rua",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "auxiliary_lights_n2",
+   "name": "Four driving lights",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights upgrade, sport level (2 of 5)",
+   "file": "models/auxiliary_lights/auxiliary_lights_n2.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_n2.png",
+   "triangles": 636,
+   "size_kb": 43.5,
+   "bounding_box_m": {
+    "width": 0.72,
+    "height": 0.172,
+    "depth": 0.132
+   },
+   "materials": [
+    "matte",
+    "light"
+   ],
+   "name_pt": "Quatro faróis de milha",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "auxiliary_lights_n3",
+   "name": "Bar with four long-range lights",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights upgrade, competition level (3 of 5)",
+   "file": "models/auxiliary_lights/auxiliary_lights_n3.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_n3.png",
+   "triangles": 612,
+   "size_kb": 40.9,
+   "bounding_box_m": {
+    "width": 1.222,
+    "height": 0.309,
+    "depth": 0.145
+   },
+   "materials": [
+    "gloss",
+    "light"
+   ],
+   "name_pt": "Barra com quatro faróis de longo alcance",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "Competição",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "auxiliary_lights_n4",
+   "name": "Rally light bar",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights upgrade, rally level (4 of 5)",
+   "file": "models/auxiliary_lights/auxiliary_lights_n4.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_n4.png",
+   "triangles": 704,
+   "size_kb": 48.7,
+   "bounding_box_m": {
+    "width": 1.222,
+    "height": 0.327,
+    "depth": 0.16
+   },
+   "materials": [
+    "gloss",
+    "carbon",
+    "light"
+   ],
+   "name_pt": "Barra de faróis de rali",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "Rali",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "auxiliary_lights_n5",
+   "name": "Rally LED bar",
+   "part_type": "Auxiliary lights",
+   "part_type_id": "auxiliary_lights",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Bodywork and aerodynamics",
+   "description": "Auxiliary lights upgrade, full build level (5 of 5)",
+   "file": "models/auxiliary_lights/auxiliary_lights_n5.glb",
+   "preview": "previews/auxiliary_lights/auxiliary_lights_n5.png",
+   "triangles": 224,
+   "size_kb": 27,
+   "bounding_box_m": {
+    "width": 1.24,
+    "height": 0.19,
+    "depth": 0.08
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "carbon",
+    "light"
+   ],
+   "name_pt": "Barra de LED de rali",
+   "part_type_pt": "Faróis auxiliares",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Faróis auxiliares, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "mud_flaps_stock",
+   "name": "Stock mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps: the stock part that comes with the car",
+   "file": "models/mud_flaps/mud_flaps_stock.glb",
+   "preview": "previews/mud_flaps/mud_flaps_stock.png",
+   "triangles": 60,
+   "size_kb": 12,
+   "bounding_box_m": {
+    "width": 0.26,
+    "height": 0.16,
+    "depth": 0.01
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de fábrica",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros: a peça original que vem no carro"
+  },
+  {
+   "id": "mud_flaps_n1",
+   "name": "Rubber mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps upgrade, street level (1 of 5)",
+   "file": "models/mud_flaps/mud_flaps_n1.glb",
+   "preview": "previews/mud_flaps/mud_flaps_n1.png",
+   "triangles": 60,
+   "size_kb": 12,
+   "bounding_box_m": {
+    "width": 0.3,
+    "height": 0.24,
+    "depth": 0.011
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de borracha",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "Rua",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "mud_flaps_n2",
+   "name": "Rally mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps upgrade, sport level (2 of 5)",
+   "file": "models/mud_flaps/mud_flaps_n2.glb",
+   "preview": "previews/mud_flaps/mud_flaps_n2.png",
+   "triangles": 72,
+   "size_kb": 13.1,
+   "bounding_box_m": {
+    "width": 0.34,
+    "height": 0.36,
+    "depth": 0.012
+   },
+   "materials": [
+    "matte",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de rali",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "mud_flaps_n3",
+   "name": "Reinforced rally mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps upgrade, competition level (3 of 5)",
+   "file": "models/mud_flaps/mud_flaps_n3.glb",
+   "preview": "previews/mud_flaps/mud_flaps_n3.png",
+   "triangles": 124,
+   "size_kb": 18,
+   "bounding_box_m": {
+    "width": 0.354,
+    "height": 0.456,
+    "depth": 0.135
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de rali reforçados",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "Competição",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "mud_flaps_n4",
+   "name": "Polyurethane mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps upgrade, rally level (4 of 5)",
+   "file": "models/mud_flaps/mud_flaps_n4.glb",
+   "preview": "previews/mud_flaps/mud_flaps_n4.png",
+   "triangles": 124,
+   "size_kb": 18,
+   "bounding_box_m": {
+    "width": 0.374,
+    "height": 0.476,
+    "depth": 0.136
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de poliuretano",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "Rali",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "mud_flaps_n5",
+   "name": "Competition polyurethane mud flaps",
+   "part_type": "Mud flaps",
+   "part_type_id": "mud_flaps",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Bodywork and aerodynamics",
+   "description": "Mud flaps upgrade, full build level (5 of 5)",
+   "file": "models/mud_flaps/mud_flaps_n5.glb",
+   "preview": "previews/mud_flaps/mud_flaps_n5.png",
+   "triangles": 148,
+   "size_kb": 20,
+   "bounding_box_m": {
+    "width": 0.394,
+    "height": 0.496,
+    "depth": 0.136
+   },
+   "materials": [
+    "matte",
+    "gloss",
+    "rubber"
+   ],
+   "name_pt": "Para-barros de poliuretano de competição",
+   "part_type_pt": "Para-barros",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Carroceria e aerodinâmica",
+   "description_pt": "Para-barros, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "all_wheel_drive_conversion_stock",
+   "name": "Stock all-wheel-drive conversion",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion: the stock part that comes with the car",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_stock.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_stock.png",
+   "triangles": 172,
+   "size_kb": 13.8,
+   "bounding_box_m": {
+    "width": 0.76,
+    "height": 0.24,
+    "depth": 0.26
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Conversão para tração integral de fábrica",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral: a peça original que vem no carro"
+  },
+  {
+   "id": "all_wheel_drive_conversion_n1",
+   "name": "All-wheel drive with viscous coupling (heavy)",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion upgrade, street level (1 of 5)",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_n1.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_n1.png",
+   "triangles": 436,
+   "size_kb": 27.3,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.26,
+    "depth": 1.51
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Tração integral com acoplamento viscoso (pesada)",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "Rua",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "all_wheel_drive_conversion_n2",
+   "name": "All-wheel drive with viscous center differential",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion upgrade, sport level (2 of 5)",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_n2.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_n2.png",
+   "triangles": 388,
+   "size_kb": 24.7,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.26,
+    "depth": 1.51
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Tração integral com central viscoso",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "all_wheel_drive_conversion_n3",
+   "name": "Lightened all-wheel drive with viscous center differential",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion upgrade, competition level (3 of 5)",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_n3.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_n3.png",
+   "triangles": 388,
+   "size_kb": 25.8,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.26,
+    "depth": 1.51
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Tração integral com central viscoso aliviada",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "Competição",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "all_wheel_drive_conversion_n4",
+   "name": "All-wheel drive with mechanical center differential",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion upgrade, rally level (4 of 5)",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_n4.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_n4.png",
+   "triangles": 424,
+   "size_kb": 28.8,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.26,
+    "depth": 1.51
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Tração integral com central mecânico",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "Rali",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "all_wheel_drive_conversion_n5",
+   "name": "Competition all-wheel drive with mechanical center differential",
+   "part_type": "All-wheel-drive conversion",
+   "part_type_id": "all_wheel_drive_conversion",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Conversions",
+   "description": "All-wheel-drive conversion upgrade, full build level (5 of 5)",
+   "file": "models/all_wheel_drive_conversion/all_wheel_drive_conversion_n5.glb",
+   "preview": "previews/all_wheel_drive_conversion/all_wheel_drive_conversion_n5.png",
+   "triangles": 424,
+   "size_kb": 28.8,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.26,
+    "depth": 1.51
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Tração integral de competição com central mecânico",
+   "part_type_pt": "Conversão para tração integral",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Conversões",
+   "description_pt": "Conversão para tração integral, melhoria de nível preparação total (5 de 5)"
+  },
+  {
+   "id": "seam_welded_shell_stock",
+   "name": "Stock seam-welded shell",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "stock",
+   "level_name": "Stock",
+   "section": "Conversions",
+   "description": "Seam-welded shell: the stock part that comes with the car",
+   "file": "models/seam_welded_shell/seam_welded_shell_stock.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_stock.png",
+   "triangles": 192,
+   "size_kb": 15.5,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Monobloco reforçado de fábrica",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "De fábrica",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado: a peça original que vem no carro"
+  },
+  {
+   "id": "seam_welded_shell_n1",
+   "name": "Welded mounting points",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "n1",
+   "level_name": "Street",
+   "section": "Conversions",
+   "description": "Seam-welded shell upgrade, street level (1 of 5)",
+   "file": "models/seam_welded_shell/seam_welded_shell_n1.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_n1.png",
+   "triangles": 480,
+   "size_kb": 35,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Pontos de fixação soldados",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "Rua",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado, melhoria de nível rua (1 de 5)"
+  },
+  {
+   "id": "seam_welded_shell_n2",
+   "name": "Shell with welded reinforcements",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "n2",
+   "level_name": "Sport",
+   "section": "Conversions",
+   "description": "Seam-welded shell upgrade, sport level (2 of 5)",
+   "file": "models/seam_welded_shell/seam_welded_shell_n2.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_n2.png",
+   "triangles": 600,
+   "size_kb": 43.5,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte"
+   ],
+   "name_pt": "Monobloco com reforços soldados",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "Esportivo",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado, melhoria de nível esportivo (2 de 5)"
+  },
+  {
+   "id": "seam_welded_shell_n3",
+   "name": "Shell seam-welded at the strut towers",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "n3",
+   "level_name": "Competition",
+   "section": "Conversions",
+   "description": "Seam-welded shell upgrade, competition level (3 of 5)",
+   "file": "models/seam_welded_shell/seam_welded_shell_n3.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_n3.png",
+   "triangles": 836,
+   "size_kb": 62.7,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Monobloco costurado nas torres",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "Competição",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado, melhoria de nível competição (3 de 5)"
+  },
+  {
+   "id": "seam_welded_shell_n4",
+   "name": "Competition shell",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "n4",
+   "level_name": "Rally",
+   "section": "Conversions",
+   "description": "Seam-welded shell upgrade, rally level (4 of 5)",
+   "file": "models/seam_welded_shell/seam_welded_shell_n4.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_n4.png",
+   "triangles": 888,
+   "size_kb": 66.3,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Monobloco de competição",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "Rali",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado, melhoria de nível rali (4 de 5)"
+  },
+  {
+   "id": "seam_welded_shell_n5",
+   "name": "Seam-welded competition shell",
+   "part_type": "Seam-welded shell",
+   "part_type_id": "seam_welded_shell",
+   "level": "n5",
+   "level_name": "Full build",
+   "section": "Conversions",
+   "description": "Seam-welded shell upgrade, full build level (5 of 5)",
+   "file": "models/seam_welded_shell/seam_welded_shell_n5.glb",
+   "preview": "previews/seam_welded_shell/seam_welded_shell_n5.png",
+   "triangles": 1024,
+   "size_kb": 75.8,
+   "bounding_box_m": {
+    "width": 1.216,
+    "height": 0.404,
+    "depth": 1.01
+   },
+   "materials": [
+    "matte",
+    "gloss"
+   ],
+   "name_pt": "Monobloco de competição costurado",
+   "part_type_pt": "Monobloco reforçado",
+   "level_name_pt": "Preparação total",
+   "section_pt": "Conversões",
+   "description_pt": "Monobloco reforçado, melhoria de nível preparação total (5 de 5)"
+  }
+ ]
+}
